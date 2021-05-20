@@ -15,7 +15,11 @@ Sprint Review & Planning every even calendar week on Wednesday at 12:00 PM [here
 [ART Documentation](https://adversarial-robustness-toolbox.readthedocs.io/en/stable/ "ART Documentation")
 
 
-[Art Application example (Black Box, Black Box Rule Based)](https://render.githubusercontent.com/view/ipynb?color_mode=light&commit=efcc8a1bb9c4cb801860a3d99fc88164c6d295b6&enc_url=68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f547275737465642d41492f616476657273617269616c2d726f627573746e6573732d746f6f6c626f782f656663633861316262396334636238303138363061336439396663383831363463366432393562362f6e6f7465626f6f6b732f61747461636b5f6d656d626572736869705f696e666572656e63652e6970796e62&nwo=Trusted-AI%2Fadversarial-robustness-toolbox&path=notebooks%2Fattack_membership_inference.ipynb&repository_id=125381318&repository_type=Repository#Black-box-attack "Art Application example (Black Box, Black Box Rule Based)")
+[Art Application example #1 (Black Box, Black Box Rule Based)](https://render.githubusercontent.com/view/ipynb?color_mode=light&commit=efcc8a1bb9c4cb801860a3d99fc88164c6d295b6&enc_url=68747470733a2f2f7261772e67697468756275736572636f6e74656e742e636f6d2f547275737465642d41492f616476657273617269616c2d726f627573746e6573732d746f6f6c626f782f656663633861316262396334636238303138363061336439396663383831363463366432393562362f6e6f7465626f6f6b732f61747461636b5f6d656d626572736869705f696e666572656e63652e6970796e62&nwo=Trusted-AI%2Fadversarial-robustness-toolbox&path=notebooks%2Fattack_membership_inference.ipynb&repository_id=125381318&repository_type=Repository#Black-box-attack "Art Application example (Black Box, Black Box Rule Based)")
+
+
+
+[Art Application example #2 (Black Box, Black Box Rule Based, Label-Base)](https://github.com/Friedrich-Mueller/privacy-evaluator/blob/main/notebooks/membership_inference_attack.ipynb "Art Application example (Black Box, Black Box Rule Based)")
 
 [ML Privacy Meter](https://github.com/privacytrustlab/ml_privacy_meter "ML Privacy Meter")
 
