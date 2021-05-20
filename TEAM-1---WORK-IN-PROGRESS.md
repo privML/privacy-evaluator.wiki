@@ -47,10 +47,10 @@
              - visualisation as in [here](https://github.com/privacytrustlab/ml_privacy_meter) should be possible
         - Two many issues about MIA on Single data points?
              - Nah ... just close all of them with one PR
-        - reworking model card info will also require adjustments in the notebooks
         - writing all the texts for the README
         - renaming `model_card_info` 
              - not that important
+             - will also require adjustments in the notebooks
         - metrics output as JSON
              - goes to the metrics class
              - only calculate that once, because these values do not change
