@@ -5,7 +5,6 @@
 -----------------------------------------
 ## Literature
 
-
 [Collection of all relevant Links](https://github.com/privML/privacy-evaluator/wiki/Collection-of-all-relevant-Links)
 
 ------------------------------------------
