@@ -1,6 +1,6 @@
 # Work documentation of Team 1 of the privML Software Project
 ## Dates
- - "Daily" Sprint Meetings every Tuesday at 9:00 AM [here] and every Thursday at 12:00 PM [here]
+ - "Daily" Scrum Meetings every Tuesday at 9:00 AM [here](https://fu-berlin.webex.com/fu-berlin/j.php?MTID=mc072a8eeeacbdcbd9971e7a8a63364f3) and every Thursday at 12:00 PM [here](https://fu-berlin.webex.com/fu-berlin/j.php?MTID=m05cbdbcca1d18626472f8c0a41273a87)
  - Sprint Review every even calendar week on Wednesday at 12:00 [here]
 -----------------------------------------
 ## Literature
