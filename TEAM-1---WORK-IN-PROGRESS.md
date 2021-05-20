@@ -1,5 +1,8 @@
 # Work documentation of Team 1 of the privML Software Project
-
+## Dates
+ - "Daily" Sprint Meetings every Tuesday at 9:00 AM [here] and every Thursday at 12:00 PM [here]
+ - Sprint Review every even calendar week on Wednesday at 12:00 [here]
+-----------------------------------------
 ## Literature
  ... some links
 
