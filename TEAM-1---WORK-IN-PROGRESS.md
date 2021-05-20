@@ -1,3 +1,11 @@
+# Work documentation of Team 1 of the privML Software Project
+
+## Literature
+ ... some links
+
+
+------------------------------------------
+## Protocols
 ### Daily Sprint 20.05.2020
 * PR of last sprint
     * Should we merge directly to the pr branch or make a PR?
@@ -29,14 +37,16 @@
         - [x] Create Wiki Page for work documentation and literature
         - [ ] fixing setup.py -> issue
         - [ ] create seperate webex room -> @blauertee
+        - [ ] github actions and branches -> Milos
     * Issues:
         - See assignments in the issues
+        - privacy score calculation should happen in the metrics class
+        - Two many issues about MIA on Single data points?
+             - Nah ... just close all of them with one PR
+        - reworking modelcard info will also require adjustments in the notebooks
 
 
 
 
 
-
-
-
-Open Questions:
+## Open Questions
