@@ -6,7 +6,7 @@ Team 1 Gitter Channel [here](https://gitter.im/privML/Group-1 "Team 1 Gitter Cha
 
 Sprint Review & Planning every even calendar week on Wednesday at 12:00 PM [here](https://fu-berlin.webex.com/fu-berlin/j.php?MTID=m08efac92580ffa62f05024b0b2875ee2)
 
-### Literatur
+### Literature
 
 [ART Repository](https://github.com/Trusted-AI/adversarial-robustness-toolbox "ART Repository")
 
