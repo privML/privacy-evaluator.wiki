@@ -39,7 +39,7 @@
         - [ ] Create team1sprint3 branch -> @marisanest
         - [x] Create Wiki Page for work documentation and literature
         - [ ] fixing setup.py -> issue
-        - [ ] create seperate webex room -> @blauertee
+        - [x] create seperate webex room -> @blauertee
         - [ ] github actions and branches -> @budmil
     * Issues:
         - See assignments in the issues
