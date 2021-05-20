@@ -10,11 +10,11 @@
 ------------------------------------------
 ## Protocols
 ### Daily Sprint 20.05.2020
-* PR of last sprint
+* PR of the last sprint
     * Should we merge directly to the pr branch or make a PR?
-    * Commit directly to branch
+    * Commit directly to the branch
     * Marisa already started fixing Franziska's requested changes
-    * Little changes requested from jury and milos
+    * Little changes requested from jury and Milos
     * Everybody fixes their own work? YES
     * Marisa and Claas will discuss the specific changes of Marisa's work
 
@@ -25,36 +25,35 @@
 
 * Actions And branches?
     * call the branch only team1?
-        * noboddy can push on overlapping branch names
+        * nobody can push on overlapping branch names
         * so no.
     * create different branches for sprints
     * running tests for every branch?
         * might be annoying for team2
-        * can't they than just ignore the tests?
+        * can't they then just ignore the tests?
         * tests take a really long time (since attack models are trained)
         * Milos will look into that
 
 * Assigning Issues/Work    
     * Little Tasks:
-        - [ ] Create team1sprint3 branch -> @marisanest
+        - [x] Create team1sprint3 branch -> @marisanest
         - [x] Create Wiki Page for work documentation and literature
         - [ ] fixing setup.py -> issue
-        - [x] create seperate webex room -> @blauertee
-        - [ ] github actions and branches -> @budmil
+        - [x] create separate Webex room -> @blauertee
+        - [ ] GitHub actions and branches -> @budmil
     * Issues:
         - See assignments in the issues
         - privacy score calculation should happen in the metrics class
              - visualisation as in [here](https://github.com/privacytrustlab/ml_privacy_meter) should be possible
         - Two many issues about MIA on Single data points?
              - Nah ... just close all of them with one PR
-        - reworking modelcard info will also require adjustments in the notebooks
+        - reworking model card info will also require adjustments in the notebooks
         - writing all the texts for the README
         - renaming `model_card_info` 
              - not that important
-        - metrics output as json
+        - metrics output as JSON
              - goes to the metrics class
-             - only calculate that once, because these values do not changes
-             - 
+             - only calculate that once, because these values do not change
 
 
 ----------------------------------------
