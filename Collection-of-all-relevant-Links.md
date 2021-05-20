@@ -1,8 +1,17 @@
 ### Organisation
 
-Gitter: https://gitter.im/privML/Group-1
+Gitter: 
+[I'm an inline-style link with title](https://www.google.com "Google's Homepage")
+
+
+[Team 1 Gitter Channel](https://gitter.im/privML/Group-1 "Team 1 Gitter Channel")
 
 SCRUM Meetings: https://fu-berlin.webex.com/fu-berlin/j.php?MTID=maf284d5f2b59cef2fb323cef78e9dd20
+
+Daily SCRUM Meetings:
+
+Milos' Room  https://fu-berlin.webex.com/meet/milob35
+
 
 ### Literatur
 
