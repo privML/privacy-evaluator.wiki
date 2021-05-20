@@ -2,9 +2,8 @@
 
 [Team 1 Gitter Channel](https://gitter.im/privML/Group-1 "Team 1 Gitter Channel")
 
-[Bi-Weekly SCRUM Meetings](https://fu-berlin.webex.com/fu-berlin/j.php?MTID=maf284d5f2b59cef2fb323cef78e9dd20 "SCRUM Meetings")
-
-[Daily SCRUM Meetings Milos' Room](https://fu-berlin.webex.com/meet/milob35 "Milos' Room")
+ - "Daily" Scrum Meetings every Tuesday at 9:00 AM [here](https://fu-berlin.webex.com/fu-berlin/j.php?MTID=mc072a8eeeacbdcbd9971e7a8a63364f3) and every Thursday at 12:00 PM [here](https://fu-berlin.webex.com/fu-berlin/j.php?MTID=m05cbdbcca1d18626472f8c0a41273a87)
+ - Sprint Review & Planning every even calendar week on Wednesday at 12:00 PM [here](https://fu-berlin.webex.com/fu-berlin/j.php?MTID=m08efac92580ffa62f05024b0b2875ee2)
 
 ### Literatur
 
