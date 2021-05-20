@@ -37,7 +37,7 @@
         - [x] Create Wiki Page for work documentation and literature
         - [ ] fixing setup.py -> issue
         - [ ] create seperate webex room -> @blauertee
-        - [ ] github actions and branches -> Milos
+        - [ ] github actions and branches -> @budmil
     * Issues:
         - See assignments in the issues
         - privacy score calculation should happen in the metrics class
@@ -45,7 +45,13 @@
         - Two many issues about MIA on Single data points?
              - Nah ... just close all of them with one PR
         - reworking modelcard info will also require adjustments in the notebooks
-
+        - writing all the texts for the README
+        - renaming `model_card_info` 
+             - not that important
+        - metrics output as json
+             - goes to the metrics class
+             - only calculate that once, because these values do not changes
+             - 
 
 
 ----------------------------------------
