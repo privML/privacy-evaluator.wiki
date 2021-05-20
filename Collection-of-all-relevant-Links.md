@@ -7,12 +7,10 @@ Team 1 Gitter Channel [here](https://gitter.im/privML/Group-1 "Team 1 Gitter Cha
 Sprint Review & Planning every even calendar week on Wednesday at 12:00 PM [here](https://fu-berlin.webex.com/fu-berlin/j.php?MTID=m08efac92580ffa62f05024b0b2875ee2)
 
 ### Literature (Papers)
-
-[Systematic Evaluation of Privacy Risks of Machine Learning Models](https://arxiv.org/pdf/2003.10595.pdf "Systematic Evaluation of Privacy Risks of Machine Learning Models")
-
+- Explanation & Definitions of the Privacy Risk Score [Systematic Evaluation of Privacy Risks of Machine Learning Models](https://arxiv.org/pdf/2003.10595.pdf "Systematic Evaluation of Privacy Risks of Machine Learning Models")
+- Effective  blackbox MIA's & How do MIAs work in generel: [Membership inference attacks against machine learning models](https://arxiv.org/pdf/1610.05820.pdf)
 
 ### Dependencies
-
 [ART Repository](https://github.com/Trusted-AI/adversarial-robustness-toolbox "ART Repository")
 
 
