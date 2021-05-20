@@ -9,7 +9,7 @@
 
 ------------------------------------------
 ## Protocols
-### Daily Sprint 20.05.2020
+### Daily Scrum 20.05.2020
 * PR of the last sprint
     * Should we merge directly to the pr branch or make a PR?
     * Commit directly to the branch
