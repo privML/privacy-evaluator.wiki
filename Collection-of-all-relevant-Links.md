@@ -1,6 +1,10 @@
+### Organisation
+
 Gitter: https://gitter.im/privML/Group-1
 
 SCRUM Meetings: https://fu-berlin.webex.com/fu-berlin/j.php?MTID=maf284d5f2b59cef2fb323cef78e9dd20
+
+### Literatur
 
 ART Repository: https://github.com/Trusted-AI/adversarial-robustness-toolbox
 
