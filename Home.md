@@ -1,1 +1,3 @@
-[I'm an inline-style link with title](https://www.google.com "Google's Homepage")
+[TEAM 1 Work in Progress](https://github.com/privML/privacy-evaluator/wiki/TEAM-1---WORK-IN-PROGRESS "TEAM 1 WORK IN PROGRESS")
+
+[Collection of all relevant Links](https://github.com/privML/privacy-evaluator/wiki/Collection-of-all-relevant-Links "Collection of all relevant Links")
