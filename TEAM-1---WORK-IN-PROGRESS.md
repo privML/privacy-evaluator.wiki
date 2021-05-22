@@ -60,4 +60,5 @@
 ----------------------------------------
 
 ## Open Questions
- ... some questions
+### Privacy Risk Score
+Definition: ![](https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%20r%28z%29%20%3D%20%5Cfrac%7BP%5Cleft%28F%5Cleft%28x%5Cright%29%20%7C%20z%20%5Cin%20D_%7Btr%7D%5Cright%29%7D%7BP%5Cleft%28F%28x%29%20%7C%20z%20%5Cin%20D_%7Btr%7D%5Cright%29%20%2B%20P%5Cleft%28F%28x%29%29%20%7C%20z%20%5Cin%20D_%7Bte%7D%5Cright%29%7D)
