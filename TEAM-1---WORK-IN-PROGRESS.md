@@ -61,11 +61,11 @@
 
 ## Open Questions
 ### Privacy Risk Score
-Trying to write up and easy to understan definition which is w&p as u can c :)
+Trying to write up and easy to understand definition which is w&p as u can c :)
 
 Definition: ![](https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%20r%28z%29%20%3D%20%5Cfrac%7BP%5Cleft%28F%5Cleft%28x%5Cright%29%20%7C%20z%20%5Cin%20D_%7Btr%7D%5Cright%29%7D%7BP%5Cleft%28F%28x%29%20%7C%20z%20%5Cin%20D_%7Btr%7D%5Cright%29%20%2B%20P%5Cleft%28F%28x%29%29%20%7C%20z%20%5Cin%20D_%7Bte%7D%5Cright%29%7D)
 
 
 
-### Target Claifier and Shadow Models
-In our MIA blackbox attack, we supply train and test data to train shadow models. Which are not the same es the target classifiers train and test data to simulate an actual attackers behaviour. For the purpose of measuring how successful the attack was (or how vulnerable the target classifier is) these results should be compared at some point to the **actual** train and test data of the target classifier. But for our attacks only one set of train and test data is ever supplied. This feels contradictory to me. What am I Missing?
+### MIAs: Target Claifier and Shadow Models (@blauertee is confused)
+In our MI blackbox attack, we supply train and test data to train shadow models. Which are not the same es the target classifiers train and test data to simulate an actual attackers behaviour. For the purpose of measuring how successful the attack was (or how vulnerable the target classifier is) these results should be compared at some point to the **actual train and test data of the target classifier**. But for our MIAs only one set of train and test data is ever supplied. This feels contradictory to me. What am I Missing?
