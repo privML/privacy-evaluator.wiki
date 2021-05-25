@@ -59,6 +59,35 @@
 
 ----------------------------------------
 
+## Protocoll 25.05.21
+- Marisa and Milos fixed their stuff in the PR
+- setup.py import error
+   - still worked for marisa
+   - try with venv
+      - marisa will link some docs
+- is there a priv risk score in art?
+- privacy risk score
+   - only for blackbox attack?
+   - quantifies how good an attack model is?
+   - we have to read the paper again
+- k datapoints
+   - visualization of the priv risk score
+   - how good is our attack model?
+   - claas will work on more ideas for visualisation
+   - infer returns only 1 or 0 for every datapoint
+- readme abstracts
+   - is a lot of work
+      - since all of the attacks have to be fully understood
+   - we should start working on it now and then improve iteratively
+
+
+TODOS:
+[ ] everybody sets up venv
+[ ] read privacy risk score
+[ ] link docs for venv in wiki -> @marisanest
+[ ] more ideas for visualization -> @erdnaf
+
+
 ## Open Questions
 ### Privacy Risk Score
 Trying to write up and easy to understand definition which is w&p as u can c :)
