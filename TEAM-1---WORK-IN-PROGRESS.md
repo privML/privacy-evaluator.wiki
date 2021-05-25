@@ -82,10 +82,10 @@
 
 
 TODOS:
-[ ] everybody sets up venv
-[ ] read privacy risk score
-[ ] link docs for venv in wiki -> @marisanest
-[ ] more ideas for visualization -> @erdnaf
+- [ ] everybody sets up venv
+- [ ] read privacy risk score
+- [ ] link docs for venv in wiki -> @marisanest
+- [ ] more ideas for visualization -> @erdnaf
 
 
 ## Open Questions
