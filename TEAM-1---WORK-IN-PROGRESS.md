@@ -96,5 +96,9 @@ Definition: ![](https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%20r%28z%29%
 
 
 
-### MIAs: Target Claifier and Shadow Models (@blauertee is confused)
-In our MI blackbox attack, we supply train and test data to train shadow models. Which are not the same es the target classifiers train and test data to simulate an actual attackers behaviour. For the purpose of measuring how successful the attack was (or how vulnerable the target classifier is) these results should be compared at some point to the **actual train and test data of the target classifier**. But for our MIAs only one set of train and test data is ever supplied. This feels contradictory to me. What am I Missing?
+### MIAs: Target Classifier and Shadow Models (@blauertee is confused)
+In our MI black box attack, we supply train and test data to train shadow models. Which are not the same as the target classifiers train and test data to simulate an actual attackers behaviour. For the purpose of measuring how successful the attack was (or how vulnerable the target classifier is) these results should be compared at some point to the **actual train and test data of the target classifier**. But for our MIAs only one set of train and test data is ever supplied. This feels contradictory to me. What am I missing?
+
+Notes with respect to this question (by @marisanest):
+* The ART attack `MembershipInferenceBlackBox` does not use shadow models. It's a different approach, which is sadly not enough explained in the code and I could not find a referenced paper either. So no idea where this implementation is coming from, but to use this attack you need to know which data was used for the target model training and which was not. This attack doesn't make sense in the real world. 
+* The other two ART attacks also follow a different approach. For both a paper is referenced (see [Collection of all relevant Links](https://github.com/privML/privacy-evaluator/wiki/Collection-of-all-relevant-Links#literature-papers)).
