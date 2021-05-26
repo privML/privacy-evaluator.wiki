@@ -7,9 +7,15 @@ Team 1 Gitter Channel [here](https://gitter.im/privML/Group-1 "Team 1 Gitter Cha
 Sprint Review & Planning every even calendar week on Wednesday at 12:00 PM [here](https://fu-berlin.webex.com/fu-berlin/j.php?MTID=m08efac92580ffa62f05024b0b2875ee2)
 
 ### Literature (Papers)
-- Explanation & Definitions of the Privacy Risk Score: [Systematic Evaluation of Privacy Risks of Machine Learning Models](https://arxiv.org/pdf/2003.10595.pdf "Systematic Evaluation of Privacy Risks of Machine Learning Models")
-- Explanation & Definitions of the Differential Training Privacy (DTP), an empirical metric to estimate the privacy risk: [Towards Measuring Membership Privacy](https://arxiv.org/pdf/1712.09136.pdf)
-- Effective blackbox MIA's & How do MIAs work in general: [Membership inference attacks against machine learning models](https://arxiv.org/pdf/1610.05820.pdf)
+- [1] Explanation & Definitions of the Privacy Risk Score: [Systematic Evaluation of Privacy Risks of Machine Learning Models](https://arxiv.org/pdf/2003.10595.pdf "Systematic Evaluation of Privacy Risks of Machine Learning Models")
+- [2] Explanation & Definitions of the Differential Training Privacy (DTP), an empirical metric to estimate the privacy risk: [Towards Measuring Membership Privacy](https://arxiv.org/pdf/1712.09136.pdf)
+- [3] Effective blackbox MIA's & How do MIAs work in general: [Membership inference attacks against machine learning models](https://arxiv.org/pdf/1610.05820.pdf)
+
+### Implementations of Literature (Papers)
+
+- [1] [inspire-group](https://github.com/inspire-group/membership-inference-evaluation)
+- [1] [tensorflow](https://github.com/tensorflow/privacy/blob/452873e9ce471346ff6faadf5f930a03a6f1fbfe/tensorflow_privacy/privacy/membership_inference_attack/membership_inference_attack.py#L220)
+- [2] [adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/ba8f84006aaa9cfc81bf9cc4d8c1642a4eacd507/art/metrics/privacy/membership_leakage.py#L43)
 
 ### Dependencies
 [ART Repository](https://github.com/Trusted-AI/adversarial-robustness-toolbox "ART Repository")
