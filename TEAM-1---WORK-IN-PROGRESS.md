@@ -84,7 +84,7 @@
 TODOS:
 - [ ] everybody sets up venv
 - [ ] read privacy risk score
-- [ ] link docs for venv in wiki -> @marisanest
+- [x] link docs for venv in wiki -> @marisanest, see [Collection of all relevant Links](https://github.com/privML/privacy-evaluator/wiki/Collection-of-all-relevant-Links#helpful-code-examples--tutorials)
 - [ ] more ideas for visualization -> @erdnaf
 
 
