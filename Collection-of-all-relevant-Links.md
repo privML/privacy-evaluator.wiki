@@ -17,7 +17,7 @@ Sprint Review & Planning every even calendar week on Wednesday at 12:00 PM [here
 - [1] [inspire-group](https://github.com/inspire-group/membership-inference-evaluation/blob/master/privacy_risk_score_utils.py)
 - [1] [tensorflow](https://github.com/tensorflow/privacy/tree/master/tensorflow_privacy/privacy/membership_inference_attack/membership_inference_attack.py)
 - [2] [adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox/tree/main/art/metrics/privacy/membership_leakage.py)
-- [4] [adversarial-robustness-toolbo](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/art/attacks/inference/membership_inference/label_only_gap_attack.py)
+- [4] [adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/art/attacks/inference/membership_inference/label_only_gap_attack.py)
 - [4] [adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/art/attacks/inference/membership_inference/label_only_boundary_distance.py)
 
 ### Dependencies
