@@ -10,12 +10,15 @@ Sprint Review & Planning every even calendar week on Wednesday at 12:00 PM [here
 - [1] Explanation & Definitions of the Privacy Risk Score: [Systematic Evaluation of Privacy Risks of Machine Learning Models](https://arxiv.org/pdf/2003.10595.pdf "Systematic Evaluation of Privacy Risks of Machine Learning Models")
 - [2] Explanation & Definitions of the Differential Training Privacy (DTP), an empirical metric to estimate the privacy risk: [Towards Measuring Membership Privacy](https://arxiv.org/pdf/1712.09136.pdf)
 - [3] Effective blackbox MIA's & How do MIAs work in general: [Membership inference attacks against machine learning models](https://arxiv.org/pdf/1610.05820.pdf)
+- [4] Explanation & Definitions of the Label-Only Membership Inference Attacks: [Label-Only Membership Inference Attacks](https://arxiv.org/pdf/2007.14321.pdf)
 
 ### Implementations of Literature (Papers)
 
-- [1] [inspire-group](https://github.com/inspire-group/membership-inference-evaluation)
-- [1] [tensorflow](https://github.com/tensorflow/privacy/blob/452873e9ce471346ff6faadf5f930a03a6f1fbfe/tensorflow_privacy/privacy/membership_inference_attack/membership_inference_attack.py#L220)
-- [2] [adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/ba8f84006aaa9cfc81bf9cc4d8c1642a4eacd507/art/metrics/privacy/membership_leakage.py#L43)
+- [1] [inspire-group](https://github.com/inspire-group/membership-inference-evaluation/blob/master/privacy_risk_score_utils.py)
+- [1] [tensorflow](https://github.com/tensorflow/privacy/tree/master/tensorflow_privacy/privacy/membership_inference_attack/membership_inference_attack.py)
+- [2] [adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox/tree/main/art/metrics/privacy/membership_leakage.py)
+- [4] [adversarial-robustness-toolbo](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/art/attacks/inference/membership_inference/label_only_gap_attack.py)
+- [4] [adversarial-robustness-toolbox](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/art/attacks/inference/membership_inference/label_only_boundary_distance.py)
 
 ### Dependencies
 [ART Repository](https://github.com/Trusted-AI/adversarial-robustness-toolbox "ART Repository")
