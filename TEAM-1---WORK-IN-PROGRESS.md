@@ -130,4 +130,20 @@ Notes with respect to this question (by @marisanest):
   - @blauertee: I just asked them in an [issue](https://github.com/Trusted-AI/adversarial-robustness-toolbox/issues/1131)
 * The other two ART attacks also follow a different approach. For both a paper is referenced (see [Collection of all relevant Links](https://github.com/privML/privacy-evaluator/wiki/Collection-of-all-relevant-Links#literature-papers)).
 
+**Mail to Franziska:**
+
+Hey Franziska,
+
+we've been trying to implement the privacy risk score as described in the [paper](https://arxiv.org/pdf/2003.10595.pdf). And encountered some problems.
+
+The implementation of the privacy risk score depends on the results of MIA based on shadow models. We thought the the [MIA implemented by art](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/art/attacks/inference/membership_inference/black_box.py) utilizes shadow models to perform it's attack. But since a few things where confusing (e.g. that the [documentation](https://adversarial-robustness-toolbox.readthedocs.io/en/stable/modules/attacks/inference/membership_inference.html#art.attacks.inference.membership_inference.MembershipInferenceBlackBox.fit) says the attack has to be supplied with the train and test data of the actual target model) we took a closer look and are now sure that only one attack model is trained and no shadow models (see [line 221](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/art/attacks/inference/membership_inference/black_box.py#L221)). We're not sure on which literature the attack implemented by ART is based, since none is linked, so we asked them in an [issue](https://github.com/Trusted-AI/adversarial-robustness-toolbox/issues/1131). Because of the lack of shadow models in ART we don't think the privacy risk score is really applicable in our situation.
+
+ART implements a different metric for membership privacy (also on point basis) called [Differential Training Privacy](https://arxiv.org/pdf/1712.09136.pdf). Would this metric also be sufficient for our purposes? Since Art has an [implementation](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/art/metrics/privacy/membership_leakage.py) of it, it's compatible with the attacks we used.
+
+If we have to use the privacy risk score, we also have to implement another MIA which actually utilizes shadow models. I don't think that we'd manage to do this in this sprint.
+
+best wishes & thanks in advance,
+
+Jakob
+
 
