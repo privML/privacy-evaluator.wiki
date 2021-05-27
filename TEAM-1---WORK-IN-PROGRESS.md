@@ -11,6 +11,28 @@
 ------------------------------------------
 ## Protocols
 ### Protocol 27.05.21
+- marisas pr
+   - restructuring of mia for pointbase attack
+   - all tests and the notebook had to be changed, so it looks like a lot
+   - attack() does not fit the attack modifier every time
+   - now an error is thrown when attack is not fitted
+- franziska merged everything
+- team1sprint3 now up to date
+- everyone is on different python version 3.7 - 3.9. that's ok.
+- marisa found a differential training privacy thingy (literature [8])
+- art implementations
+   - papers inked in literature
+   - blackbox attack has no shadow models, question github (see literature)
+- difficulties understanding implementations of the privacy risk score
+- 
+
+
+TODOS:
+- [ ] Mail an franziska -> @blauertee
+   - ART Privacy Score?
+   - Tf privacy risk score?
+   - no shadow models in art?
+- [ ] think about we wanna be rated -> @everyone
 
 
 ### Protocoll 25.05.21
