@@ -116,8 +116,8 @@ TODOS:
 - [Presentation for tomorrow](https://docs.google.com/presentation/d/1dOckaptjc6mz8rB62DcK3PneJXOsVnG4TiZ5m79oIcY/edit?usp=sharing)
 - TODOs:
     - [ ] prepare presentation -> everybody
-    - [ ] improve docs of privacy risk score -> @blauertee
-    - [ ] make privacy risk score tests work -> @blauertee
+    - [x] improve docs of privacy risk score -> @blauertee
+    - [x] make privacy risk score tests work -> @blauertee
     - [ ] open PRs to team1sprint3 -> everbody who made changes
     - [ ] open PR to main -> @marisanest
     - [ ] improve READMEs for MIAs -> @Friedrich-Müller
