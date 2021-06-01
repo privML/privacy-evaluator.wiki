@@ -112,7 +112,7 @@ TODOS:
 
 
 -----------------------------------
-### Daily Scrum 01.05.2021
+### Daily Scrum 01.06.2021
 - [Presentation for tomorrow](https://docs.google.com/presentation/d/1dOckaptjc6mz8rB62DcK3PneJXOsVnG4TiZ5m79oIcY/edit?usp=sharing)
 - TODOs:
     - [ ] prepare presentation -> everybody
