@@ -30,6 +30,7 @@ Sprint Review & Planning every even calendar week on Wednesday at 12:00 PM [here
 - [Running membership inference attacks on the Nursery data](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/notebooks/attack_membership_inference.ipynb)
 - [Python virtual environments tutorial](https://realpython.com/python-virtual-environments-a-primer/)
 - [TensorFlow notebook with examples of the use of the membership_probability (i.e. the privacy risk score)](https://github.com/tensorflow/privacy/blob/master/tensorflow_privacy/privacy/membership_inference_attack/codelabs/membership_probability_codelab.ipynb)
+- [TensorFlow notebook with examples of the use of MIAs (i.e. the privacy risk score)](https://github.com/tensorflow/privacy/blob/master/tensorflow_privacy/privacy/membership_inference_attack/codelabs/codelab.ipynb)
 
 ### Similar Projects (with helpful Code snippets)
 
