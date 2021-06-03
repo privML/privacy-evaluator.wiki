@@ -159,8 +159,8 @@ TODOS:
 
 TODOs:
 - [ ] look over relative import PR -> @marisanest
-- [ ] create new sprint4 branch -> @blauertee
-- [ ] ask team2 for regular meetings every 2 weeks -> @blauertee
+- [x] create new sprint4 branch -> @blauertee
+- [x] ask team2 for regular meetings every 2 weeks -> @blauertee
 
 
 ## Open Questions
