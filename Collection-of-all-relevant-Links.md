@@ -31,6 +31,7 @@ Sprint Review & Planning every even calendar week on Wednesday at 12:00 PM [here
 - [Python virtual environments tutorial](https://realpython.com/python-virtual-environments-a-primer/)
 - [TensorFlow notebook with examples of the use of the membership_probability (i.e. the privacy risk score)](https://github.com/tensorflow/privacy/blob/master/tensorflow_privacy/privacy/membership_inference_attack/codelabs/membership_probability_codelab.ipynb)
 - [TensorFlow notebook with examples of the use of MIAs (i.e. the privacy risk score)](https://github.com/tensorflow/privacy/blob/master/tensorflow_privacy/privacy/membership_inference_attack/codelabs/codelab.ipynb)
+- [Blogpost by Franziska explainging MIAs with tf privacy](https://franziska-boenisch.de/posts/2021/01/membership-inference/)
 
 ### Similar Projects (with helpful Code snippets)
 
