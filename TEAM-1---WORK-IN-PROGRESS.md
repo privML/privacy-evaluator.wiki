@@ -122,6 +122,14 @@ TODOS:
     - [ ] open PR to main -> @marisanest
     - [ ] improve READMEs for MIAs -> @Friedrich-Müller
 
+### Sprint Planning & Presentation & Review 02.06.2021
+#### Retrospective
+- We're bit tail heavy and did everything in the end, it got stressful, we should change that
+- Things have to work on our systems
+- Not everybody knows what the other's are/where doing
+    - Maybe improve github working structure?
+#### Sprint Planning:
+- Franziska will share a model that overfits to make testing MIAs easier
 
 
 ## Open Questions
