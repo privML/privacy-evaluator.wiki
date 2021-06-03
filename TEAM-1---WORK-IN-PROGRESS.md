@@ -10,7 +10,7 @@
 
 ------------------------------------------
 ## Protocols
-### Protocol 27.05.21
+### Daily Scrum 27.05.21
 - marisas pr
    - restructuring of mia for pointbase attack
    - all tests and the notebook had to be changed, so it looks like a lot
@@ -33,9 +33,9 @@ TODOS:
    - Tf privacy risk score?
    - no shadow models in art?
 - [ ] think about we wanna be rated -> @everyone
+------------------------
 
-
-### Protocoll 25.05.21
+### Daily Scrum 25.05.21
 - Marisa and Milos fixed their stuff in the PR
 - setup.py import error
    - still worked for marisa
@@ -121,7 +121,7 @@ TODOS:
     - [ ] open PRs to team1sprint3 -> everbody who made changes
     - [ ] open PR to main -> @marisanest
     - [ ] improve READMEs for MIAs -> @Friedrich-Müller
-
+-----------------------------
 ### Sprint Planning & Presentation & Review 02.06.2021
 #### Retrospective
 - We're bit tail heavy and did everything in the end, it got stressful, we should change that
