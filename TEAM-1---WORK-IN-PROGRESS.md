@@ -130,6 +130,36 @@ TODOS:
     - Maybe improve github working structure?
 #### Sprint Planning:
 - Franziska will share a model that overfits to make testing MIAs easier
+- Zalando want's to test our stuff after this sprint
+
+### Daily Scrum 03.06.21
+- Franziskas Blogpost about tf privacy is really helpfull
+- Everybody should have the same environment
+   - We should write down how to install
+   - Use Anaconda
+   - Anaconda has a huge overhead maybe miniconda?
+   - we created an issue for iot
+- making sprints less tail heavy
+   - marisa wasn't happy with waiting for merges 
+   - faster reviews
+   - what do reviews even mean? 
+   - from now on we rotate reviews and do the thoroughly
+      - that means understanding the code & running the tests
+   - deadline 2 days before increment presentation
+      - PR deadline Sunday
+      - bug fixing Monday
+      - presentation Tuesday
+   - work on feature branches directly on privML/privacy-evaluator
+   - changing to relative imports
+      - will do
+   - think about the other team 
+      - make use of team2needed label
+   - make biweekly meetings with team2
+
+TODOs:
+- [ ] look over relative import PR -> @marisanest
+- [ ] create new sprint4 branch -> @blauertee
+- [ ] ask team2 for regular meetings every 2 weeks -> @blauertee
 
 
 ## Open Questions
