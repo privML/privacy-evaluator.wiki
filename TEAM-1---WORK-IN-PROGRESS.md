@@ -132,13 +132,14 @@ TODOS:
 - Franziska will share a model that overfits to make testing MIAs easier
 - Zalando want's to test our stuff after this sprint
 
+--------------------------------------
 ### Daily Scrum 03.06.21
 - Franziskas Blogpost about tf privacy is really helpfull
 - Everybody should have the same environment
    - We should write down how to install
    - Use Anaconda
    - Anaconda has a huge overhead maybe miniconda?
-   - we created an issue for iot
+   - we created an issue for it
 - making sprints less tail heavy
    - marisa wasn't happy with waiting for merges 
    - faster reviews
