@@ -214,3 +214,7 @@ Notes with respect to this question (by @marisanest):
 > Franziska
 
 
+## Open Discussion Points
+### Requirements.txt
+
+Please add new imported packages to the requirements.txt file.
