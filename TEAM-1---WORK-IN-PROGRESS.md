@@ -158,7 +158,7 @@ TODOS:
    - make biweekly meetings with team2
 
 TODOs:
-- [ ] look over relative import PR -> @marisanest
+- [x] look over relative import PR -> @marisanest
 - [x] create new sprint4 branch -> @blauertee
 - [x] ask team2 for regular meetings every 2 weeks -> @blauertee
 
@@ -217,3 +217,7 @@ Notes with respect to this question (by @marisanest):
 ### Requirements.txt
 
 Please add newly imported packages to the requirements.txt file and to the setup.py file (into the `install_requires` list). I am not 100% sure if writing down all packages twice is the best solution, but I found some references to why this should be done that way: [stackoverflow](https://stackoverflow.com/a/33685899) and [packaging.python.](https://packaging.python.org/discussions/install-requires-vs-requirements/). And I will also ask Adrin.
+
+### MANIFEST.in
+
+If you have files, that are not included by default when installing the `privacy-evaluator (e.g. model files, test directories, docs, etc.) you can add them into the MANIFEST.in file.
