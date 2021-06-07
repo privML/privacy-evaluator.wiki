@@ -216,7 +216,7 @@ Notes with respect to this question (by @marisanest):
 ## Open Discussion Points
 ### Requirements.txt
 
-Please add newly imported packages to the requirements.txt file and to the setup.py file (into the `install_requires` list). I am not 100% sure if writing down all packages twice is the best solution, but I found some references to why this should be done that way: [stackoverflow](https://stackoverflow.com/a/33685899) and [packaging.python.](https://packaging.python.org/discussions/install-requires-vs-requirements/). And I will also ask Adrin.
+Please add newly imported packages to the requirements.txt file and to the setup.py file (into the `install_requires` list). I am not 100% sure if writing down all packages twice is the best solution, but I found some references to why this should be done that way: [stackoverflow](https://stackoverflow.com/a/33685899) and [packaging.python.](https://packaging.python.org/discussions/install-requires-vs-requirements/). And I also asked Adrin about it: [#114](https://github.com/privML/privacy-evaluator/issues/114).
 
 ### MANIFEST.in
 
