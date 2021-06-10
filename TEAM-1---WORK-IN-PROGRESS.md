@@ -163,55 +163,18 @@ TODOs:
 - [x] ask team2 for regular meetings every 2 weeks -> @blauertee
 
 
+
+--------------------------------------
+### Daily Scrum 10.06.21
+- maybe merge User Output and the attack analyses class in a later sprint
+- user output has been improved
+   - user output is now exportable as json
+   - redundant arguments
+- @jrtorhoff has worked a lot on slicing
+
+
+
 ## Open Questions
-### Privacy Risk Score
-Trying to write up and easy to understand definition which is w&p as u can c :)
-
-Definition: ![](https://latex.codecogs.com/png.image?%5Cdpi%7B110%7D%20r%28z%29%20%3D%20%5Cfrac%7BP%5Cleft%28F%5Cleft%28x%5Cright%29%20%7C%20z%20%5Cin%20D_%7Btr%7D%5Cright%29%7D%7BP%5Cleft%28F%28x%29%20%7C%20z%20%5Cin%20D_%7Btr%7D%5Cright%29%20%2B%20P%5Cleft%28F%28x%29%29%20%7C%20z%20%5Cin%20D_%7Bte%7D%5Cright%29%7D)
-
-
-
-### MIAs: Target Classifier and Shadow Models (@blauertee is confused)
-In our MI black box attack, we supply train and test data to train shadow models. Which are not the same as the target classifiers train and test data to simulate an actual attackers behaviour. For the purpose of measuring how successful the attack was (or how vulnerable the target classifier is) these results should be compared at some point to the **actual train and test data of the target classifier**. But for our MIAs only one set of train and test data is ever supplied. This feels contradictory to me. What am I missing?
-
-Notes with respect to this question (by @marisanest):
-* The ART attack `MembershipInferenceBlackBox` does not use shadow models. It's a different approach, which is sadly not enough explained in the code and I could not find a referenced paper either. So no idea where this implementation is coming from, but to use this attack you need to know which data was used for the target model training and which was not. So you train the attack model with data that is split into training data and test data/non-training data of the target model. You use a part of this data for training and the other part to later test the performance of the attack model.
-  - @blauertee: I just asked them in an [issue](https://github.com/Trusted-AI/adversarial-robustness-toolbox/issues/1131)
-* The other two ART attacks also follow a different approach. For both a paper is referenced (see [Collection of all relevant Links](https://github.com/privML/privacy-evaluator/wiki/Collection-of-all-relevant-Links#literature-papers)).
-
-**Mail to Franziska:**
-
-> Hey Franziska,
-
-> we've been trying to implement the privacy risk score as described in the [paper](https://arxiv.org/pdf/2003.10595.pdf). And encountered some problems.
-
-> The implementation of the privacy risk score depends on the results of MIA based on shadow models. We thought the the [MIA implemented by art](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/art/attacks/inference/membership_inference/black_box.py) utilizes shadow models to perform it's attack. But since a few things where confusing (e.g. that the [documentation](https://adversarial-robustness-toolbox.readthedocs.io/en/stable/modules/attacks/inference/membership_inference.html#art.attacks.inference.membership_inference.MembershipInferenceBlackBox.fit) says the attack has to be supplied with the train and test data of the actual target model) we took a closer look and are now sure that only one attack model is trained and no shadow models (see [line 221](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/art/attacks/inference/membership_inference/black_box.py#L221)). We're not sure on which literature the attack implemented by ART is based, since none is linked, so we asked them in an [issue](https://github.com/Trusted-AI/adversarial-robustness-toolbox/issues/1131). Because of the lack of shadow models in ART we don't think the privacy risk score is really applicable in our situation.
-
-> ART implements a different metric for membership privacy (also on point basis) called [Differential Training Privacy](https://arxiv.org/pdf/1712.09136.pdf). Would this metric also be sufficient for our purposes? Since Art has an [implementation](https://github.com/Trusted-AI/adversarial-robustness-toolbox/blob/main/art/metrics/privacy/membership_leakage.py) of it, it's compatible with the attacks we used.
-
-> If we have to use the privacy risk score, we also have to implement another MIA which actually utilizes shadow models. I don't think that we'd manage to do this in this sprint.
-
-> best wishes & thanks in advance,
-
-> Jakob
-
-**Franziskas answer:**
-> Hi Jakob,
-
-> thank you for your email.
-
-> Actually, it's all right. Recent work has shown [1] that one shadow model is sufficient to perform membership inference. Therefore, the original target model can be used as the shadow model (since it perfectly mimics the target model, because it IS the target model). Therefore, the privacy risk score is applicable. Also in TensorFlow Privacy, they only have one shadow model, which is the target model itself and they are able to calculate the score. Therefore, you should be too and if you are unsure how to do it, check how they implement it in TensorFlow.
-
-> Good idea to open an issue and ask in ART.
-
-> Differential Privacy is no metric, even though it has the parameter epsilon. But eplison needs to be calculated during training and cannot be determined after training. It is hence not suitable for your task.
-
-> Therefore, please find a solution on how to integrate the attack score into your implementation, it should work exactly as in TensorFlow. You won't need to implement another MIA.
-
-> And one more thing: could you in the future please contact me over my AISEC address where I have more regular access to: franziska.boenisch@aisec.fraunhofer.de
-
-> Thank you and have a nice weekend
-> Franziska
 
 ## Open Discussion Points
 ### Requirements.txt
