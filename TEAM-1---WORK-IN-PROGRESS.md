@@ -191,6 +191,17 @@ TODOs:
    - what do some parameters do
        - empirically speaking: they have an influence on how long it takes the function to terminate
    - a [paper](https://arxiv.org/abs/2007.14321) is linked 
+- READMEs
+   - get more technical 
+   - maybe the docu is too much orientated on the paper then on our actual implementation
+   - we should be clear about where our implementation diverges from the papers
+- rename MIAs to more expressive things
+- test of team2 taking too long
+   - you have to load the whole dataset in our CIFAR10 pytorch implementation
+- rethink tests and do them in a better way
+   - how sophisticated should they be -> ask franziska
+- do global CPU vs. GPU option
+- [Presentation for sprint review](https://docs.google.com/presentation/d/1Roj-vLMLWbtUnDBmK-DAUDv1A44YVOMTk64e3Feac6w/edit?usp=sharing)
 
 
 ## Open Questions
