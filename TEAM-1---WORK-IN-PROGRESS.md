@@ -172,6 +172,25 @@ TODOs:
    - redundant arguments
 - @jrtorhoff has worked a lot on slicing
 
+------------------------------------
+### Daily Scrum 15.06.21
+- Meeting with team 2
+    - only when needed
+    - put all parameters except target_model into MIA instead of attack interface
+    - For Rule based attack we don't need these parameters (only needed in the fit method) could be an argument there
+- some PRs merged
+- fixture `autouse = true` necessarily?
+- MIA BB from art shuffles output
+    - why??
+    - you don't know which data points have been successfully inferred.
+    - open an issue
+- different outputs for different attacks in different notebooks, franziska might not be happy
+    - maybe out put should be in grammatically correct sentences (make it more human readable)
+- Decision Boundary attack takes ages
+   - maybe try with franziskas models
+   - what do some parameters do
+       - empirically speaking: they have an influence on how long it takes the function to terminate
+   - a [paper](https://arxiv.org/abs/2007.14321) is linked 
 
 
 ## Open Questions
