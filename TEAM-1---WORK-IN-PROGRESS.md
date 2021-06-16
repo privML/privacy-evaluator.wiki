@@ -119,7 +119,7 @@ TODOS:
     - [x] improve docs of privacy risk score -> @blauertee
     - [x] make privacy risk score tests work -> @blauertee
     - [ ] open PRs to team1sprint3 -> everbody who made changes
-    - [ ] open PR to main -> @marisanest
+    - [x] open PR to main -> @marisanest
     - [ ] improve READMEs for MIAs -> @Friedrich-Müller
 -----------------------------
 ### Sprint Planning & Presentation & Review 02.06.2021
