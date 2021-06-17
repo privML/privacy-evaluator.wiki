@@ -203,6 +203,15 @@ TODOs:
 - do global CPU vs. GPU option
 - [Presentation for sprint review](https://docs.google.com/presentation/d/1Roj-vLMLWbtUnDBmK-DAUDv1A44YVOMTk64e3Feac6w/edit?usp=sharing)
 
+### Daily Scrum 17.06.2021
+
+- assigning issues
+- get in progress stuff ready till Saturday evening
+    - put that into sprint4 branch
+
+TODO:
+- [ ] ask team two about logging/verbose -> @blauertee
+
 
 ## Open Questions
 
