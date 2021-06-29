@@ -211,7 +211,9 @@ TODOs:
 
 TODO:
 - [ ] ask team two about logging/verbose -> @blauertee
-
+--------------------
+### Daily Scrum 29.06.2021
+- [Presentation for tomorrow](https://docs.google.com/presentation/d/1ec7Bs2wWS_SjyrLCTPGENXL6JD35lIkKje5KfUij_Lo/edit#slide=id.gdb15b99cd3_2_96)
 
 ## Open Questions
 
